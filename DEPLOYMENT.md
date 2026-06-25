@@ -33,6 +33,7 @@ Vercel 프로젝트에서 Settings > Environment Variables에 아래 값을 추�
 
 ```env
 ADMIN_PASSWORD=너만아는관리자비밀번호
+ISSUE_SECRET=자동발급용비밀키
 SUPABASE_URL=https://너의프로젝트.supabase.co
 SUPABASE_SERVICE_ROLE_KEY=너의-service-role-key
 LICENSE_ISSUER=Moment Camera
@@ -69,3 +70,9 @@ https://moment-license-admin.vercel.app
 ```
 
 앱은 이 주소 뒤에 `/api/licenses/activate`를 붙여서 인증합니다.
+
+자동발급 API는 이 주소 뒤에 `/api/licenses/issue`를 붙여서 사용합니다.
+
+```text
+https://momentcameraadmin.netlify.app/api/licenses/issue
+```
